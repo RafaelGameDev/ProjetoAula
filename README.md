@@ -1,2 +1,2 @@
 # ProjetoAulaKanban
-Projeto de teste Kanbam para aula
+Projeto de teste para aula usando um site profissional estilizado com Tailwind.
